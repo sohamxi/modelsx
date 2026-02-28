@@ -1,0 +1,13 @@
+{
+  "name": "symptom-diagnosis-app",
+  "version": "1.0.0",
+  "description": "A web app that suggests diseases based on symptoms and prescribes relevant medicine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

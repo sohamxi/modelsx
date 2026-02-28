@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symptom Diagnosis App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+        </svg>
+        <h1>MediCheck</h1>
+      </div>
+      <p class="subtitle">Symptom-based disease diagnosis &amp; medicine suggestion</p>
+    </header>
+
+    <div class="disclaimer-banner">
+      <strong>Disclaimer:</strong> This tool is for informational purposes only. It is NOT a substitute for professional medical advice. Always consult a qualified healthcare provider.
+    </div>
+
+    <main>
+      <!-- Step 1: Symptom Selection -->
+      <section id="step-symptoms" class="step active">
+        <div class="step-header">
+          <span class="step-number">1</span>
+          <h2>Select Your Symptoms</h2>
+        </div>
+
+        <div class="search-bar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+          <input type="text" id="symptom-search" placeholder="Search symptoms..." autocomplete="off">
+        </div>
+
+        <div id="selected-symptoms" class="selected-symptoms"></div>
+
+        <div id="symptom-categories" class="symptom-categories"></div>
+
+        <div class="actions">
+          <button id="btn-clear" class="btn btn-secondary" disabled>Clear All</button>
+          <button id="btn-diagnose" class="btn btn-primary" disabled>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+            Get Diagnosis
+          </button>
+        </div>
+      </section>
+
+      <!-- Step 2: Results -->
+      <section id="step-results" class="step">
+        <div class="step-header">
+          <span class="step-number">2</span>
+          <h2>Diagnosis Results</h2>
+        </div>
+
+        <div id="results-container" class="results-container"></div>
+
+        <div class="actions">
+          <button id="btn-back" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+            Start Over
+          </button>
+        </div>
+      </section>
+
+      <!-- Loading -->
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyzing symptoms...</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>MediCheck &copy; 2026 &mdash; For educational purposes only</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

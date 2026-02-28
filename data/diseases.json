@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "name": "Common Cold",
+    "description": "A viral infection of the upper respiratory tract affecting the nose and throat.",
+    "symptoms": ["runny_nose", "sneezing", "sore_throat", "cough", "mild_fever", "headache", "body_ache", "congestion"],
+    "severity": "mild",
+    "medicines": [
+      { "name": "Acetaminophen (Tylenol)", "dosage": "500mg every 4-6 hours", "purpose": "Pain and fever relief" },
+      { "name": "Dextromethorphan (Robitussin)", "dosage": "10-20mg every 4 hours", "purpose": "Cough suppressant" },
+      { "name": "Pseudoephedrine (Sudafed)", "dosage": "60mg every 4-6 hours", "purpose": "Nasal decongestant" }
+    ],
+    "advice": "Rest, drink plenty of fluids, and avoid close contact with others. Symptoms usually resolve in 7-10 days."
+  },
+  {
+    "id": 2,
+    "name": "Influenza (Flu)",
+    "description": "A contagious respiratory illness caused by influenza viruses.",
+    "symptoms": ["high_fever", "body_ache", "fatigue", "cough", "headache", "chills", "sore_throat", "runny_nose", "muscle_pain"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Oseltamivir (Tamiflu)", "dosage": "75mg twice daily for 5 days", "purpose": "Antiviral medication" },
+      { "name": "Ibuprofen (Advil)", "dosage": "200-400mg every 4-6 hours", "purpose": "Fever and pain relief" },
+      { "name": "Guaifenesin (Mucinex)", "dosage": "200-400mg every 4 hours", "purpose": "Expectorant for chest congestion" }
+    ],
+    "advice": "Seek medical attention if symptoms worsen. Rest and stay hydrated. Get annual flu vaccination for prevention."
+  },
+  {
+    "id": 3,
+    "name": "Migraine",
+    "description": "A neurological condition causing intense, debilitating headaches often with other symptoms.",
+    "symptoms": ["severe_headache", "nausea", "vomiting", "sensitivity_to_light", "sensitivity_to_sound", "blurred_vision", "dizziness"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Sumatriptan (Imitrex)", "dosage": "50-100mg at onset", "purpose": "Migraine-specific pain relief" },
+      { "name": "Ibuprofen (Advil)", "dosage": "400mg at onset", "purpose": "Anti-inflammatory pain relief" },
+      { "name": "Metoclopramide (Reglan)", "dosage": "10mg as needed", "purpose": "Anti-nausea medication" }
+    ],
+    "advice": "Rest in a dark, quiet room. Identify and avoid triggers. Consult a neurologist for frequent migraines."
+  },
+  {
+    "id": 4,
+    "name": "Gastroenteritis (Stomach Flu)",
+    "description": "Inflammation of the stomach and intestines, typically caused by viral or bacterial infection.",
+    "symptoms": ["nausea", "vomiting", "diarrhea", "stomach_cramps", "mild_fever", "loss_of_appetite", "dehydration", "body_ache"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Loperamide (Imodium)", "dosage": "2mg after first loose stool, then 1mg after each subsequent", "purpose": "Anti-diarrheal" },
+      { "name": "Ondansetron (Zofran)", "dosage": "4-8mg every 8 hours", "purpose": "Anti-nausea medication" },
+      { "name": "Oral Rehydration Salts (ORS)", "dosage": "As directed on packet, dissolved in water", "purpose": "Rehydration therapy" }
+    ],
+    "advice": "Stay hydrated with small, frequent sips. Eat bland foods (BRAT diet). Seek medical help if symptoms persist beyond 48 hours."
+  },
+  {
+    "id": 5,
+    "name": "Allergic Rhinitis (Hay Fever)",
+    "description": "An allergic response causing cold-like symptoms triggered by allergens such as pollen, dust, or pet dander.",
+    "symptoms": ["sneezing", "runny_nose", "itchy_eyes", "watery_eyes", "congestion", "itchy_throat", "postnasal_drip"],
+    "severity": "mild",
+    "medicines": [
+      { "name": "Cetirizine (Zyrtec)", "dosage": "10mg once daily", "purpose": "Antihistamine" },
+      { "name": "Fluticasone (Flonase)", "dosage": "2 sprays per nostril once daily", "purpose": "Nasal corticosteroid spray" },
+      { "name": "Loratadine (Claritin)", "dosage": "10mg once daily", "purpose": "Non-drowsy antihistamine" }
+    ],
+    "advice": "Avoid known allergens. Keep windows closed during high pollen seasons. Use air purifiers indoors."
+  },
+  {
+    "id": 6,
+    "name": "Hypertension (High Blood Pressure)",
+    "description": "A chronic condition where blood pressure against artery walls is consistently too high.",
+    "symptoms": ["headache", "dizziness", "blurred_vision", "shortness_of_breath", "chest_pain", "nosebleeds", "fatigue"],
+    "severity": "severe",
+    "medicines": [
+      { "name": "Amlodipine (Norvasc)", "dosage": "5-10mg once daily", "purpose": "Calcium channel blocker" },
+      { "name": "Lisinopril (Zestril)", "dosage": "10-40mg once daily", "purpose": "ACE inhibitor" },
+      { "name": "Hydrochlorothiazide (Microzide)", "dosage": "12.5-25mg once daily", "purpose": "Diuretic" }
+    ],
+    "advice": "Monitor blood pressure regularly. Reduce salt intake, exercise regularly, and manage stress. This requires ongoing medical supervision."
+  },
+  {
+    "id": 7,
+    "name": "Type 2 Diabetes",
+    "description": "A chronic metabolic condition affecting how the body processes blood sugar (glucose).",
+    "symptoms": ["frequent_urination", "excessive_thirst", "fatigue", "blurred_vision", "slow_healing_wounds", "numbness_in_extremities", "unexplained_weight_loss"],
+    "severity": "severe",
+    "medicines": [
+      { "name": "Metformin (Glucophage)", "dosage": "500-1000mg twice daily", "purpose": "Blood sugar regulation" },
+      { "name": "Glipizide (Glucotrol)", "dosage": "5mg once daily before breakfast", "purpose": "Stimulates insulin production" },
+      { "name": "Sitagliptin (Januvia)", "dosage": "100mg once daily", "purpose": "DPP-4 inhibitor for blood sugar control" }
+    ],
+    "advice": "Monitor blood sugar levels regularly. Follow a balanced diet low in refined sugars. Exercise regularly. This requires ongoing medical supervision."
+  },
+  {
+    "id": 8,
+    "name": "Urinary Tract Infection (UTI)",
+    "description": "An infection in any part of the urinary system — kidneys, bladder, ureters, or urethra.",
+    "symptoms": ["painful_urination", "frequent_urination", "lower_abdominal_pain", "cloudy_urine", "blood_in_urine", "mild_fever", "pelvic_pain"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Nitrofurantoin (Macrobid)", "dosage": "100mg twice daily for 5 days", "purpose": "Antibiotic" },
+      { "name": "Trimethoprim-Sulfamethoxazole (Bactrim)", "dosage": "1 tablet twice daily for 3 days", "purpose": "Antibiotic" },
+      { "name": "Phenazopyridine (Pyridium)", "dosage": "200mg three times daily for 2 days", "purpose": "Urinary pain relief" }
+    ],
+    "advice": "Drink plenty of water. Urinate frequently. Seek medical attention for proper diagnosis and prescription. Do not self-medicate with antibiotics."
+  },
+  {
+    "id": 9,
+    "name": "Asthma",
+    "description": "A chronic condition where airways narrow, swell, and produce extra mucus, making breathing difficult.",
+    "symptoms": ["shortness_of_breath", "wheezing", "chest_tightness", "cough", "difficulty_breathing", "rapid_breathing"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Albuterol (ProAir HFA)", "dosage": "2 puffs every 4-6 hours as needed", "purpose": "Quick-relief bronchodilator" },
+      { "name": "Fluticasone (Flovent)", "dosage": "88-220mcg twice daily", "purpose": "Inhaled corticosteroid for long-term control" },
+      { "name": "Montelukast (Singulair)", "dosage": "10mg once daily in the evening", "purpose": "Leukotriene modifier for prevention" }
+    ],
+    "advice": "Always carry your rescue inhaler. Identify and avoid triggers. Follow your asthma action plan. Seek emergency care for severe attacks."
+  },
+  {
+    "id": 10,
+    "name": "Conjunctivitis (Pink Eye)",
+    "description": "Inflammation or infection of the transparent membrane lining the eyelid and eyeball.",
+    "symptoms": ["red_eyes", "itchy_eyes", "watery_eyes", "eye_discharge", "swollen_eyelids", "sensitivity_to_light", "gritty_feeling_in_eyes"],
+    "severity": "mild",
+    "medicines": [
+      { "name": "Erythromycin Ophthalmic Ointment", "dosage": "Apply to affected eye 2-4 times daily", "purpose": "Antibiotic for bacterial infection" },
+      { "name": "Ketotifen (Zaditor) Eye Drops", "dosage": "1 drop in affected eye twice daily", "purpose": "Antihistamine for allergic conjunctivitis" },
+      { "name": "Artificial Tears", "dosage": "1-2 drops as needed", "purpose": "Lubrication and comfort" }
+    ],
+    "advice": "Avoid touching or rubbing eyes. Wash hands frequently. Do not share towels or pillows. Discard eye makeup used during infection."
+  },
+  {
+    "id": 11,
+    "name": "Bronchitis",
+    "description": "Inflammation of the lining of bronchial tubes, which carry air to and from the lungs.",
+    "symptoms": ["persistent_cough", "mucus_production", "chest_discomfort", "fatigue", "shortness_of_breath", "mild_fever", "chills", "body_ache"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Guaifenesin (Mucinex)", "dosage": "200-400mg every 4 hours", "purpose": "Expectorant to loosen mucus" },
+      { "name": "Dextromethorphan (Delsym)", "dosage": "30mg every 6-8 hours", "purpose": "Cough suppressant" },
+      { "name": "Ibuprofen (Advil)", "dosage": "200-400mg every 4-6 hours", "purpose": "Pain and fever relief" }
+    ],
+    "advice": "Rest and drink fluids. Use a humidifier. Avoid smoking and irritants. See a doctor if cough lasts more than 3 weeks."
+  },
+  {
+    "id": 12,
+    "name": "Sinusitis",
+    "description": "Inflammation or swelling of the tissue lining the sinuses, often caused by infection.",
+    "symptoms": ["facial_pain", "congestion", "runny_nose", "headache", "postnasal_drip", "cough", "mild_fever", "reduced_smell"],
+    "severity": "mild",
+    "medicines": [
+      { "name": "Amoxicillin", "dosage": "500mg three times daily for 10 days", "purpose": "Antibiotic for bacterial sinusitis" },
+      { "name": "Oxymetazoline (Afrin)", "dosage": "2-3 sprays per nostril twice daily (max 3 days)", "purpose": "Nasal decongestant spray" },
+      { "name": "Fluticasone (Flonase)", "dosage": "2 sprays per nostril once daily", "purpose": "Nasal corticosteroid" }
+    ],
+    "advice": "Use saline nasal rinses. Apply warm compresses to the face. Stay hydrated. See a doctor if symptoms persist beyond 10 days."
+  },
+  {
+    "id": 13,
+    "name": "Anxiety Disorder",
+    "description": "A mental health condition characterized by persistent, excessive worry and fear about everyday situations.",
+    "symptoms": ["restlessness", "rapid_heartbeat", "sweating", "trembling", "fatigue", "difficulty_concentrating", "insomnia", "irritability", "muscle_tension"],
+    "severity": "moderate",
+    "medicines": [
+      { "name": "Sertraline (Zoloft)", "dosage": "50-200mg once daily", "purpose": "SSRI antidepressant/anti-anxiety" },
+      { "name": "Buspirone (Buspar)", "dosage": "5-10mg two to three times daily", "purpose": "Anti-anxiety medication" },
+      { "name": "Hydroxyzine (Vistaril)", "dosage": "25-50mg up to 4 times daily", "purpose": "Anti-anxiety/antihistamine for acute relief" }
+    ],
+    "advice": "Consider cognitive behavioral therapy (CBT). Practice relaxation techniques. Exercise regularly. Limit caffeine and alcohol. Seek professional mental health support."
+  },
+  {
+    "id": 14,
+    "name": "Dermatitis (Eczema)",
+    "description": "A group of conditions that cause inflammation and irritation of the skin.",
+    "symptoms": ["skin_rash", "itching", "dry_skin", "redness", "swelling", "cracked_skin", "blisters"],
+    "severity": "mild",
+    "medicines": [
+      { "name": "Hydrocortisone Cream 1%", "dosage": "Apply thin layer to affected area 2-3 times daily", "purpose": "Topical corticosteroid for inflammation" },
+      { "name": "Cetirizine (Zyrtec)", "dosage": "10mg once daily", "purpose": "Antihistamine for itch relief" },
+      { "name": "Moisturizing Cream (Eucerin/CeraVe)", "dosage": "Apply liberally after bathing and as needed", "purpose": "Skin barrier repair and hydration" }
+    ],
+    "advice": "Moisturize frequently. Avoid harsh soaps and hot water. Wear soft, breathable fabrics. Identify and avoid triggers."
+  },
+  {
+    "id": 15,
+    "name": "Pneumonia",
+    "description": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid.",
+    "symptoms": ["high_fever", "cough", "shortness_of_breath", "chest_pain", "fatigue", "chills", "sweating", "nausea", "rapid_breathing", "mucus_production"],
+    "severity": "severe",
+    "medicines": [
+      { "name": "Azithromycin (Z-Pack)", "dosage": "500mg day 1, then 250mg days 2-5", "purpose": "Antibiotic" },
+      { "name": "Acetaminophen (Tylenol)", "dosage": "500-1000mg every 4-6 hours", "purpose": "Fever and pain relief" },
+      { "name": "Guaifenesin (Mucinex)", "dosage": "200-400mg every 4 hours", "purpose": "Expectorant" }
+    ],
+    "advice": "Seek immediate medical attention. Rest and stay hydrated. Complete the full course of antibiotics. Pneumonia can be life-threatening — do not delay treatment."
+  }
+]
